@@ -162,7 +162,7 @@ export default function ProductCard({ product, compact = false }) {
               {product.movie} · {product.actor}
             </p>
           </div>
-          <div className='flex items-center gap-1 flex-shrink-0'>
+          <div className='flex items-center gap-1 shrink-0'>
             <span className='text-[#ccff00] text-xs'>★</span>
             <span className='text-xs text-[#888899]'>{product.rating}</span>
           </div>
