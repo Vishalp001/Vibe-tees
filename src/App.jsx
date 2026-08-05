@@ -3,6 +3,8 @@ import Navbar from './components/common/Navbar'
 import { FilterProvider } from './contexts/FilterContext'
 import { CartProvider } from './contexts/CartContext'
 import { AuthProvider } from './contexts/AuthContext'
+import AuthModal from './components/AuthModal'
+import CartDrawer from './components/common/CartDrawer'
 import AppRoutes from './routes/AppRoutes'
 import Footer from './components/common/Footer'
 import ValueSection from './components/common/ValueSection'
@@ -19,6 +21,8 @@ function App() {
             <FeaturedProduct />
             <ValueSection />
             <Footer />
+            <CartDrawer />
+            <AuthModal />
           </FilterProvider>
         </CartProvider>
       </AuthProvider>

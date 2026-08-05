@@ -1,6 +1,6 @@
 const MarqueeBanner = () => {
   return (
-    <div className='overflow-hidden py-4' style={{ background: '#ccff00' }}>
+    <div className='overflow-hidden py-4' style={{ background: '#fff' }}>
       <div className='flex whitespace-nowrap animate-marquee'>
         {[...Array(2)].map((_, i) => (
           <span key={i} className='flex items-center gap-4 pr-4'>

@@ -10,8 +10,8 @@ export default function Navbar() {
   const {
     user,
     openLogin,
-    // openSignup,
-    // isWishlisted
+    //  openSignup,
+    //  isWishlisted
   } = useAuth()
   const { search, setSearch, searchSuggestions, setActiveTag } = useFilter()
   const [showSearch, setShowSearch] = useState(false)
@@ -40,6 +40,13 @@ export default function Navbar() {
     { label: 'Trending', tag: 'trending' },
   ]
 
+  // const navLinks = [
+  //   { label: 'Home', tag: 'bollywood' },
+  //   { label: 'About', tag: 'hollywood' },
+  //   { label: 'Serivces', tag: 'ott' },
+  //   { label: 'Connect', tag: 'trending' },
+  // ]
+
   const handleNavLink = (link) => {
     if (link.tag) {
       setActiveTag(null)
@@ -65,7 +72,7 @@ export default function Navbar() {
         <div className='flex items-center justify-between h-16'>
           {/* Logo */}
           <Link to={'/'}>
-            <button className='font-display text-xl tracking-widest text-[#ccff00] text-glow-neon shrink-0 hover:opacity-80 transition-opacity'>
+            <button className='font-display text-xl tracking-widest text-white text-glow-neon shrink-0 hover:opacity-80 transition-opacity'>
               CULT THREADS
             </button>
           </Link>
@@ -76,7 +83,7 @@ export default function Navbar() {
               <button
                 key={link.label}
                 onClick={() => navigate(link.tag)}
-                className='px-4 py-2 text-sm font-medium text-[#888899] hover:text-[#F0F0F5] hover:bg-white/5 rounded-lg transition-all duration-200'
+                className='px-4 py-2 text-sm font-medium text-[#F0F0F5] hover:text-[#F0F0F5] hover:bg-white/5 rounded-lg transition-all duration-200'
               >
                 {link.label}
               </button>
@@ -158,7 +165,7 @@ export default function Navbar() {
 
             {/* Wishlist */}
             <button
-              onClick={() => (user ? navigate('account') : openLogin())}
+              onClick={() => (user ? navigate('/account') : openLogin())}
               className='relative p-2.5 text-[#888899] hover:text-[#F0F0F5] hover:bg-white/5 rounded-xl transition-all'
               aria-label='Wishlist'
             >
@@ -219,10 +226,10 @@ export default function Navbar() {
                     {user.avatar}
                   </button>
                   {showUserMenu && (
-                    <div className='absolute right-0 top-full mt-2 w-48 glass rounded-xl overflow-hidden z-50 animate-fade-in'>
+                    <div className='absolute right-0 top-full mt-2 w-48 glass rounded-xl overflow-hidden animate-fade-in'>
                       <button
                         onClick={() => {
-                          navigate('account')
+                          navigate('/account')
                           setShowUserMenu(false)
                         }}
                         className='w-full text-left px-4 py-3 text-sm text-[#F0F0F5] hover:bg-white/5 transition-colors'
@@ -253,8 +260,10 @@ export default function Navbar() {
                 </>
               ) : (
                 <button
-                  onClick={openLogin}
-                  className='px-4 py-2 text-sm font-semibold text-[#0F0F12] bg-[#ccff00] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all'
+                  onClick={() => {
+                    openLogin()
+                  }}
+                  className='px-4 py-2 text-sm font-semibold text-[#0F0F12] bg-[#fff] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all'
                 >
                   Login
                 </button>

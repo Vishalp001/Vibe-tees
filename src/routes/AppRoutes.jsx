@@ -1,19 +1,16 @@
 import { Route, Routes } from 'react-router-dom'
-// import Login from '../pages/Login'
-// import Orders from '../pages/Orders'
-// import Checkout from '../pages/Checkout'
-// import OrderConfirmation from '../pages/OrderConfirmation'
 import Home from '../pages/Home'
+import AccountPage from '../pages/AccountPage'
 
 const AppRoutes = () => {
   return (
-    <Routes>
-      <Route path='/' element={<Home />} />
-      {/* <Route path='/login' element={<Login />} />
-      <Route path='/order/:id' element={<OrderConfirmation />} />
-      <Route path='/orders' element={<Orders />} />
-      <Route path='/checkout' element={<Checkout />} /> */}
-    </Routes>
+    <div className='pt-16'>
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/account' element={<AccountPage />} />
+        {/* <Route path='/order/:id' element={<OrderConfirmation />} /> */}
+      </Routes>
+    </div>
   )
 }
 
