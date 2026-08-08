@@ -68,14 +68,14 @@ export default function ProductDetailPage() {
       <div className='py-4 px-6 max-w-7xl mx-auto'>
         <div className='flex items-center gap-2 text-xs text-[#555566] font-mono'>
           <button
-            onClick={() => navigate('home')}
+            onClick={() => navigate('/')}
             className='hover:text-[#F0F0F5] transition-colors'
           >
             Home
           </button>
           <span>›</span>
           <button
-            onClick={() => navigate('catalog')}
+            onClick={() => navigate('/catalog')}
             className='hover:text-[#F0F0F5] transition-colors'
           >
             All Tees

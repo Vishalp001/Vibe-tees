@@ -34,33 +34,22 @@ export default function Navbar() {
   }, [])
 
   const navLinks = [
-    { label: 'Trending', tag: 'trending' },
-    { label: 'Bollywood', tag: 'bollywood' },
-    { label: 'Hollywood', tag: 'hollywood' },
-    { label: 'Web Series', tag: 'ott' },
+    { label: 'Trending', tag: '/catalog?filter=trending' },
+    { label: 'Bollywood', tag: '/catalog?filter=bollywood' },
+    { label: 'Hollywood', tag: '/catalog?filter=hollywood' },
+    { label: 'Web Series', tag: '/catalog?filter=ott' },
   ]
 
-  // const navLinks = [
-  //   { label: 'Home', tag: 'bollywood' },
-  //   { label: 'About', tag: 'hollywood' },
-  //   { label: 'Serivces', tag: 'ott' },
-  //   { label: 'Connect', tag: 'trending' },
-  // ]
-
   const handleNavLink = (link) => {
-    if (link.tag) {
-      setActiveTag(null)
-      navigate('catalog', { category: link.tag })
-    } else {
-      navigate('catalog', { sort: 'popular' })
-    }
+    setActiveTag(null)
+    navigate(link.tag)
     setMobileMenuOpen(false)
   }
 
   const handleSuggestionClick = (suggestion) => {
-    setSearch('')
     setShowSuggestions(false)
-    navigate('product', { productId: suggestion.id })
+
+    navigate(`/catalog?search=${encodeURIComponent(suggestion.label)}`)
   }
 
   return (

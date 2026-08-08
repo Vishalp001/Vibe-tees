@@ -97,7 +97,7 @@ const HeroSection = () => {
                 Shop All Tees →
               </button>
               <button
-                onClick={() => navigate('catalog', { category: 'bollywood' })}
+                onClick={() => navigate('/catalog?filter=bollywood')}
                 className='px-8 py-4 font-semibold text-[#F0F0F5] rounded-2xl border border-white/15 hover:border-white/30 hover:bg-white/5 transition-all text-sm'
               >
                 Bollywood Drops
