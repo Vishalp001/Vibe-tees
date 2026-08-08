@@ -3,7 +3,7 @@ export const heroSlides = [
     title: 'WEAR THE\nDIALOGUE',
     subtitle: 'Sacred Games · Mirzapur · Dark Knight · Breaking Bad',
     quote: '"Risk hai toh ishq hai"',
-    accent: '#ccff00',
+    accent: '#f0f0f5',
   },
   {
     title: 'ICONIC\nTEES DROP',

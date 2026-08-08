@@ -76,13 +76,13 @@ export default function CartDrawer() {
               <p className='font-display text-xl text-[#888899] tracking-wider'>
                 YOUR BAG IS EMPTY
               </p>
-              <p className='text-sm text-[#555566]'>Add some iconic tees!</p>
+              <p className='text-sm text-[#bebec2]'>Add some iconic tees!</p>
               <button
                 onClick={() => {
                   setIsDrawerOpen(false)
                   navigate('catalog')
                 }}
-                className='mt-4 px-6 py-3 bg-[#CCFF00] text-[#0F0F12] font-bold rounded-xl hover:bg-[#d4ff33] transition-all'
+                className='mt-4 px-6 py-3 bg-[#f0f0f5] text-[#0F0F12] font-bold rounded-xl hover:bg-[#dadada] transition-all'
               >
                 Shop Now
               </button>
@@ -112,7 +112,7 @@ export default function CartDrawer() {
                     {item.product.movie}
                   </p>
                   <div className='flex items-center gap-2 mt-1'>
-                    <span className='text-xs font-mono text-[#CCFF00] bg-[#CCFF00]/10 px-2 py-0.5 rounded-md'>
+                    <span className='text-xs font-mono text-[#f0f0f5] bg-[#f0f0f5]/10 px-2 py-0.5 rounded-md'>
                       SIZE: {item.size}
                     </span>
                   </div>
@@ -144,7 +144,7 @@ export default function CartDrawer() {
                       </span>
                       <button
                         onClick={() => removeItem(item.key)}
-                        className='text-[#555566] hover:text-red-400 transition-colors'
+                        className='text-[#bebec2] hover:text-red-400 transition-colors'
                       >
                         <svg
                           width='14'
@@ -184,7 +184,7 @@ export default function CartDrawer() {
                 />
                 <button
                   onClick={handleApplyCoupon}
-                  className='px-4 py-2.5 text-sm font-bold text-[#0F0F12] bg-[#CCFF00] rounded-xl hover:bg-[#d4ff33] transition-all'
+                  className='px-4 py-2.5 text-sm font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-xl hover:bg-[#dadada] transition-all'
                 >
                   Apply
                 </button>
@@ -204,7 +204,7 @@ export default function CartDrawer() {
             )}
             {couponMsg && (
               <p
-                className={`text-xs text-center font-medium ${couponMsg.success ? 'text-[#CCFF00]' : 'text-red-400'}`}
+                className={`text-xs text-center font-medium ${couponMsg.success ? 'text-[#f0f0f5]' : 'text-red-400'}`}
               >
                 {couponMsg.message}
               </p>
@@ -217,7 +217,7 @@ export default function CartDrawer() {
                 <span>₹{subtotal.toLocaleString()}</span>
               </div>
               {discount > 0 && (
-                <div className='flex justify-between text-sm text-[#CCFF00]'>
+                <div className='flex justify-between text-sm text-[#f0f0f5]'>
                   <span>Discount</span>
                   <span>−₹{discount.toLocaleString()}</span>
                 </div>
@@ -226,7 +226,7 @@ export default function CartDrawer() {
                 <span>Shipping</span>
                 <span>
                   {shipping === 0 ? (
-                    <span className='text-[#CCFF00]'>FREE</span>
+                    <span className='text-[#f0f0f5]'>FREE</span>
                   ) : (
                     `₹${shipping}`
                   )}
@@ -254,13 +254,13 @@ export default function CartDrawer() {
                   setIsDrawerOpen(false)
                   navigate('checkout')
                 }}
-                className='py-3 text-sm font-bold text-[#0F0F12] bg-[#CCFF00] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all'
+                className='py-3 text-sm font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-xl hover:bg-[#dadada] glow-neon-sm transition-all'
               >
                 Checkout →
               </button>
             </div>
 
-            <p className='text-center text-xs text-[#555566]'>
+            <p className='text-center text-xs text-[#bebec2]'>
               {shipping > 0
                 ? `Add ₹${999 - subtotal} more for FREE shipping`
                 : '🎉 You have free shipping!'}

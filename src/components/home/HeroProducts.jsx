@@ -11,7 +11,7 @@ const HeroProducts = () => {
         {trending.slice(0, 4).map((p, i) => (
           <div
             key={p.id}
-            onClick={() => navigate('product', { productId: p.id })}
+            onClick={() => navigate(`product/${p.id}`)}
             className='rounded-2xl overflow-hidden cursor-pointer card-hover'
             style={{
               aspectRatio: '3/4',
@@ -37,7 +37,7 @@ const HeroProducts = () => {
                 <p className='font-semibold text-xs text-[#F0F0F5] truncate'>
                   {p.name}
                 </p>
-                <p className='font-bold text-sm text-[#ccff00]'>₹{p.price}</p>
+                <p className='font-bold text-sm text-[#f0f0f5]'>₹{p.price}</p>
               </div>
             </div>
           </div>

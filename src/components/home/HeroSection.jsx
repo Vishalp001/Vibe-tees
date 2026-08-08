@@ -57,7 +57,7 @@ const HeroSection = () => {
           <div>
             {/* Tag */}
             <div className='inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 badge-neon text-xs font-mono font-bold uppercase tracking-wider'>
-              <span className='w-2 h-2 rounded-full bg-[#ccff00] animate-pulse-slow' />
+              <span className='w-2 h-2 rounded-full bg-[#f0f0f5] animate-pulse-slow' />
               New Drop — December 2024
             </div>
 
@@ -92,7 +92,7 @@ const HeroSection = () => {
             <div className='flex flex-wrap gap-4'>
               <button
                 onClick={() => navigate('catalog')}
-                className='px-8 py-4 font-bold text-[#0F0F12] bg-[#ccff00] rounded-2xl hover:bg-[#d4ff33] glow-neon transition-all text-sm hover:scale-105'
+                className='px-8 py-4 font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-2xl hover:bg-[#dadada] glow-neon transition-all text-sm hover:scale-105'
               >
                 Shop All Tees →
               </button>
@@ -112,8 +112,8 @@ const HeroSection = () => {
                 ['4.8★', 'Avg Rating'],
               ].map(([val, label]) => (
                 <div key={label}>
-                  <p className='font-display text-2xl text-[#ccff00]'>{val}</p>
-                  <p className='text-xs text-[#555566] mt-0.5'>{label}</p>
+                  <p className='font-display text-2xl text-[#f0f0f5]'>{val}</p>
+                  <p className='text-xs text-[#bebec2] mt-0.5'>{label}</p>
                 </div>
               ))}
             </div>
@@ -136,7 +136,7 @@ const HeroSection = () => {
               style={{
                 width: i === heroIndex ? '2rem' : '0.5rem',
                 background:
-                  i === heroIndex ? '#ccff00' : 'rgba(255,255,255,0.2)',
+                  i === heroIndex ? '#f0f0f5' : 'rgba(255,255,255,0.2)',
               }}
             />
           ))}

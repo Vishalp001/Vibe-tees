@@ -16,7 +16,13 @@ export function FilterProvider({ children }) {
   const [selectedSizes, setSelectedSizes] = useState([])
   const [priceRange, setPriceRange] = useState([0, 2000])
   const [sortBy, setSortBy] = useState('popular')
-  const [activeTag, setActiveTag] = useState(null)
+  const [activeTag, setActiveTag] = useState([])
+
+  const toggleTag = useCallback((tag) => {
+    setActiveTag((prev) =>
+      prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag],
+    )
+  }, [])
 
   const toggleCategory = useCallback((cat) => {
     setSelectedCategories((prev) =>
@@ -42,7 +48,7 @@ export function FilterProvider({ children }) {
     setSelectedSizes([])
     setPriceRange([0, 2000])
     setSortBy('popular')
-    setActiveTag(null)
+    setActiveTag([])
     setSearch('')
   }, [])
 
@@ -60,12 +66,16 @@ export function FilterProvider({ children }) {
       )
     }
 
-    if (activeTag) {
-      const tag = activeTag.toLowerCase().replace(/\s+/g, '-')
-      result = result.filter(
-        (p) =>
-          p.tags.some((t) => t.includes(tag)) ||
-          p.movie.toLowerCase().includes(activeTag.toLowerCase()),
+    if (activeTag.length > 0) {
+      result = result.filter((p) =>
+        activeTag?.some((tag) => {
+          const normalized = tag.toLowerCase().replace(/\s+/g, '-')
+
+          return (
+            p.tags.some((t) => t.includes(normalized)) ||
+            p.movie.toLowerCase().includes(tag.toLowerCase())
+          )
+        }),
       )
     }
 
@@ -137,7 +147,7 @@ export function FilterProvider({ children }) {
     selectedCategories.length +
     selectedTypes.length +
     selectedSizes.length +
-    (activeTag ? 1 : 0) +
+    activeTag.length +
     (priceRange[0] > 0 || priceRange[1] < 2000 ? 1 : 0)
 
   return (

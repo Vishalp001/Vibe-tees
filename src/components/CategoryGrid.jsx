@@ -8,7 +8,7 @@ const CategoryGrid = () => {
     <section className='py-20 max-w-7xl mx-auto px-6'>
       <div className='flex items-end justify-between mb-10'>
         <div>
-          <p className='text-xs font-mono text-[#ccff00] uppercase tracking-widest mb-2'>
+          <p className='text-xs font-mono text-[#f0f0f5] uppercase tracking-widest mb-2'>
             Shop by Universe
           </p>
           <h2 className='font-display text-4xl text-[#F0F0F5]'>
@@ -26,7 +26,7 @@ const CategoryGrid = () => {
       <div className='grid grid-cols-1 md:grid-cols-3 gap-6'>
         {categories.map((cat, i) => {
           const catProducts = products.filter((p) => p.category === cat.id)
-          const colors = ['#ccff00', '#7C3AED', '#00F0FF']
+          const colors = ['#f0f0f5', '#7C3AED', '#00F0FF']
           const color = colors[i]
           return (
             <button

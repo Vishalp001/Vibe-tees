@@ -31,12 +31,12 @@ export default function AccountPage() {
         <h1 className='font-display text-4xl text-[#F0F0F5]'>
           SIGN IN TO CONTINUE
         </h1>
-        <p className='text-[#555566]'>
+        <p className='text-[#bebec2]'>
           Access your orders, wishlist, and saved addresses
         </p>
         <button
           onClick={openLogin}
-          className='px-8 py-4 font-bold text-[#0F0F12] bg-[#CCFF00] rounded-2xl hover:bg-[#d4ff33] glow-neon transition-all'
+          className='px-8 py-4 font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-2xl hover:bg-[#dadada] glow-neon transition-all'
         >
           Login / Sign Up
         </button>
@@ -92,8 +92,8 @@ export default function AccountPage() {
             ['Saved Addresses', user.addresses.length],
           ].map(([label, val]) => (
             <div key={label} className='text-center'>
-              <p className='font-display text-2xl text-[#CCFF00]'>{val}</p>
-              <p className='text-xs text-[#555566] mt-0.5'>{label}</p>
+              <p className='font-display text-2xl text-[#f0f0f5]'>{val}</p>
+              <p className='text-xs text-[#bebec2] mt-0.5'>{label}</p>
             </div>
           ))}
         </div>
@@ -110,7 +110,7 @@ export default function AccountPage() {
             onClick={() => setActiveTab(tab.id)}
             className='px-5 py-2.5 text-sm font-semibold rounded-lg transition-all'
             style={{
-              background: activeTab === tab.id ? '#CCFF00' : 'transparent',
+              background: activeTab === tab.id ? '#f0f0f5' : 'transparent',
               color: activeTab === tab.id ? '#0F0F12' : '#888899',
             }}
           >
@@ -130,7 +130,7 @@ export default function AccountPage() {
               </p>
               <button
                 onClick={() => navigate('catalog')}
-                className='mt-4 px-6 py-3 bg-[#CCFF00] text-[#0F0F12] font-bold rounded-xl hover:bg-[#d4ff33] transition-all'
+                className='mt-4 px-6 py-3 bg-[#f0f0f5] text-[#0F0F12] font-bold rounded-xl hover:bg-[#dadada] transition-all'
               >
                 Shop Now
               </button>
@@ -148,7 +148,7 @@ export default function AccountPage() {
                 <div className='flex items-start justify-between gap-4 mb-4'>
                   <div>
                     <div className='flex items-center gap-3 mb-1'>
-                      <p className='font-mono text-sm text-[#CCFF00] font-bold'>
+                      <p className='font-mono text-sm text-[#f0f0f5] font-bold'>
                         #{order.id}
                       </p>
                       <span
@@ -157,7 +157,7 @@ export default function AccountPage() {
                         {STATUS_LABELS[order.status] || order.status}
                       </span>
                     </div>
-                    <p className='text-xs text-[#555566]'>
+                    <p className='text-xs text-[#bebec2]'>
                       Ordered: {order.date}
                     </p>
                   </div>
@@ -174,7 +174,7 @@ export default function AccountPage() {
                     >
                       <div>
                         <span className='text-[#F0F0F5]'>{item.name}</span>
-                        <span className='text-[#555566] ml-2'>
+                        <span className='text-[#bebec2] ml-2'>
                           Size {item.size} × {item.qty}
                         </span>
                       </div>
@@ -188,7 +188,7 @@ export default function AccountPage() {
                 <div className='flex gap-3'>
                   <button
                     onClick={() => navigate('tracking')}
-                    className='px-4 py-2 text-sm font-semibold text-[#CCFF00] border border-[#CCFF00]/30 rounded-xl hover:bg-[#CCFF00]/10 transition-all'
+                    className='px-4 py-2 text-sm font-semibold text-[#f0f0f5] border border-[#f0f0f5]/30 rounded-xl hover:bg-[#f0f0f5]/10 transition-all'
                   >
                     Track Order
                   </button>
@@ -267,7 +267,7 @@ export default function AccountPage() {
               </p>
               <button
                 onClick={() => navigate('catalog')}
-                className='mt-4 px-6 py-3 bg-[#CCFF00] text-[#0F0F12] font-bold rounded-xl hover:bg-[#d4ff33] transition-all'
+                className='mt-4 px-6 py-3 bg-[#f0f0f5] text-[#0F0F12] font-bold rounded-xl hover:bg-[#dadada] transition-all'
               >
                 Discover Tees
               </button>
@@ -299,7 +299,7 @@ export default function AccountPage() {
                         {product.name}
                       </p>
                       <p className='text-xs text-[#888899]'>{product.movie}</p>
-                      <p className='font-bold text-[#CCFF00] mt-1'>
+                      <p className='font-bold text-[#f0f0f5] mt-1'>
                         ₹{product.price}
                       </p>
                     </div>

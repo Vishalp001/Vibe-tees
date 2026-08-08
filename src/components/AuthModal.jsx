@@ -67,7 +67,7 @@ export default function AuthModal() {
 
           {/* Logo */}
           <div className='text-center mb-8'>
-            <p className='font-display text-2xl tracking-widest text-[#CCFF00] text-glow-neon'>
+            <p className='font-display text-2xl tracking-widest text-[#f0f0f5] text-glow-neon'>
               CULT THREADS
             </p>
             <p className='text-sm text-[#888899] mt-1'>Wear the dialogue.</p>
@@ -85,7 +85,7 @@ export default function AuthModal() {
                   setModalMode(mode)
                   setStep('input')
                 }}
-                className={`flex-1 py-2.5 text-sm font-semibold rounded-lg capitalize transition-all ${modalMode === mode ? 'bg-[#CCFF00] text-[#0F0F12]' : 'text-[#888899] hover:text-[#F0F0F5]'}`}
+                className={`flex-1 py-2.5 text-sm font-semibold rounded-lg capitalize transition-all ${modalMode === mode ? 'bg-[#f0f0f5] text-[#0F0F12]' : 'text-[#888899] hover:text-[#F0F0F5]'}`}
               >
                 {mode}
               </button>
@@ -130,12 +130,12 @@ export default function AuthModal() {
               <button
                 onClick={handleSend}
                 disabled={loading || !identifier.trim()}
-                className='w-full py-3.5 font-bold text-[#0F0F12] bg-[#CCFF00] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed'
+                className='w-full py-3.5 font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-xl hover:bg-[#dadada] glow-neon-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed'
               >
                 {loading ? 'Sending OTP...' : 'Continue with OTP →'}
               </button>
 
-              <p className='text-center text-xs text-[#555566]'>
+              <p className='text-center text-xs text-[#bebec2]'>
                 We'll send a 4-digit OTP to verify your identity
               </p>
             </div>
@@ -166,7 +166,7 @@ export default function AuthModal() {
               <button
                 onClick={handleVerify}
                 disabled={loading || otp.some((d) => !d)}
-                className='w-full py-3.5 font-bold text-[#0F0F12] bg-[#CCFF00] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all disabled:opacity-50'
+                className='w-full py-3.5 font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-xl hover:bg-[#dadada] glow-neon-sm transition-all disabled:opacity-50'
               >
                 {loading ? 'Verifying...' : 'Verify & Login'}
               </button>
@@ -186,7 +186,7 @@ export default function AuthModal() {
               className='flex-1'
               style={{ borderColor: 'rgba(255,255,255,0.06)' }}
             />
-            <span className='text-xs text-[#555566]'>or continue with</span>
+            <span className='text-xs text-[#bebec2]'>or continue with</span>
             <hr
               className='flex-1'
               style={{ borderColor: 'rgba(255,255,255,0.06)' }}

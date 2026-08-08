@@ -21,13 +21,6 @@ export default function ProductCard({ product, compact = false }) {
     setTimeout(() => setAddedPulse(false), 1200)
   }
 
-  const badgeClass =
-    {
-      neon: 'badge-neon',
-      purple: 'badge-purple',
-      cyan: 'badge-cyan',
-    }[product.badgeType] || 'badge-neon'
-
   return (
     <div
       className='relative group rounded-2xl overflow-hidden card-hover cursor-pointer'
@@ -37,7 +30,9 @@ export default function ProductCard({ product, compact = false }) {
       }}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onClick={() => navigate('product', { productId: product.id })}
+      onClick={() =>
+        navigate(`product/${product.id}`, { productId: product.id })
+      }
     >
       {/* Image area */}
       <div
@@ -76,7 +71,7 @@ export default function ProductCard({ product, compact = false }) {
         />
 
         {/* Top badges */}
-        <div className='absolute top-3 left-3 right-3 flex items-start justify-between'>
+        {/* <div className='absolute top-3 left-3 right-3 flex items-start justify-between'>
           <span
             className={`text-xs font-bold px-2.5 py-1 rounded-lg font-mono uppercase tracking-wide ${badgeClass}`}
           >
@@ -87,7 +82,7 @@ export default function ProductCard({ product, compact = false }) {
               -{product.discount}%
             </span>
           )}
-        </div>
+        </div> */}
 
         {/* Wishlist button */}
         <button
@@ -127,7 +122,7 @@ export default function ProductCard({ product, compact = false }) {
             transform: hovered ? 'translateY(0)' : 'translateY(8px)',
           }}
         >
-          <p className='text-xs text-[#ccff00]/80 font-mono italic leading-relaxed line-clamp-2'>
+          <p className='text-xs text-[#f0f0f5]/80 font-mono italic leading-relaxed line-clamp-2'>
             "{product.shortQuote}"
           </p>
         </div>
@@ -143,7 +138,7 @@ export default function ProductCard({ product, compact = false }) {
           >
             <button
               onClick={handleQuickAdd}
-              className={`w-full py-2.5 text-xs font-bold text-[#0F0F12] rounded-xl transition-all ${addedPulse ? 'bg-[#00F0FF] glow-cyan scale-95' : 'bg-[#ccff00] hover:bg-[#d4ff33] glow-neon-sm'}`}
+              className={`w-full py-2.5 text-xs font-bold text-[#0F0F12] rounded-xl transition-all ${addedPulse ? 'bg-[#00F0FF] glow-cyan scale-95' : 'bg-[#f0f0f5] hover:bg-[#dadada] glow-neon-sm'}`}
             >
               {addedPulse ? '✓ Added to Bag!' : '+ Quick Add to Bag'}
             </button>
@@ -163,13 +158,13 @@ export default function ProductCard({ product, compact = false }) {
             </p>
           </div>
           <div className='flex items-center gap-1 shrink-0'>
-            <span className='text-[#ccff00] text-xs'>★</span>
+            <span className='text-[#f0f0f5] text-xs'>★</span>
             <span className='text-xs text-[#888899]'>{product.rating}</span>
           </div>
         </div>
 
         {!compact && (
-          <p className='text-xs text-[#555566] mt-2 line-clamp-2 italic'>
+          <p className='text-xs text-[#bebec2] mt-2 line-clamp-2 italic'>
             "{product.shortQuote}"
           </p>
         )}
@@ -179,7 +174,7 @@ export default function ProductCard({ product, compact = false }) {
             <span className='font-bold text-[#F0F0F5]'>
               ₹{product.price.toLocaleString()}
             </span>
-            <span className='text-xs text-[#555566] line-through'>
+            <span className='text-xs text-[#bebec2] line-through'>
               ₹{product.originalPrice.toLocaleString()}
             </span>
           </div>
@@ -201,11 +196,11 @@ export default function ProductCard({ product, compact = false }) {
                 className='px-2 py-0.5 text-xs rounded-md transition-all'
                 style={{
                   background:
-                    quickSize === size ? '#ccff00' : 'rgba(255,255,255,0.05)',
+                    quickSize === size ? '#f0f0f5' : 'rgba(255,255,255,0.05)',
                   color: quickSize === size ? '#0F0F12' : '#888899',
                   border:
                     quickSize === size
-                      ? '1px solid #ccff00'
+                      ? '1px solid #f0f0f5'
                       : '1px solid rgba(255,255,255,0.08)',
                   fontWeight: quickSize === size ? 700 : 400,
                 }}

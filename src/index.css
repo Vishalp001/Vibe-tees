@@ -261,7 +261,7 @@ input[type='range']::-webkit-slider-thumb {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #ccff00;
+  background: #f0f0f5;
   cursor: pointer;
   box-shadow: 0 0 8px rgba(204, 255, 0, 0.5);
 }
@@ -269,14 +269,14 @@ input[type='range']::-moz-range-thumb {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #ccff00;
+  background: #f0f0f5;
   cursor: pointer;
   border: none;
 }
 
 /* Checkbox styling */
 input[type='checkbox'] {
-  accent-color: #ccff00;
+  accent-color: #f0f0f5;
 }
 
 /* Input focus glow */
@@ -291,7 +291,7 @@ input[type='checkbox'] {
 /* Badge styles */
 .badge-neon {
   background: rgba(204, 255, 0, 0.15);
-  color: #ccff00;
+  color: #f0f0f5;
   border: 1px solid rgba(204, 255, 0, 0.3);
 }
 .badge-purple {

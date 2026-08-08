@@ -17,7 +17,7 @@ const ValueSection = () => {
             <p className='font-semibold text-sm text-[#F0F0F5] mb-1'>
               {prop.title}
             </p>
-            <p className='text-xs text-[#555566]'>{prop.desc}</p>
+            <p className='text-xs text-[#bebec2]'>{prop.desc}</p>
           </div>
         ))}
       </div>

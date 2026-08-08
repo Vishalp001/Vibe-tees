@@ -34,7 +34,7 @@ const FeaturedProduct = () => {
               />
             </div>
             <div
-              className='absolute -bottom-4 -right-4 w-32 h-32 rounded-2xl overflow-hidden border-2 border-[#ccff00]/30'
+              className='absolute -bottom-4 -right-4 w-32 h-32 rounded-2xl overflow-hidden border-2 border-[#f0f0f5]/30'
               style={{ background: '#1C1C26' }}
             >
               <img
@@ -54,7 +54,7 @@ const FeaturedProduct = () => {
             <p className='text-[#888899] text-sm mb-4'>
               {products[6].movie} · {products[6].actor}
             </p>
-            <blockquote className='text-[#ccff00] font-display text-2xl mb-6 text-glow-neon leading-tight'>
+            <blockquote className='text-[#f0f0f5] font-display text-2xl mb-6 text-glow-neon leading-tight'>
               "{products[6].fullQuote}"
             </blockquote>
             <p className='text-[#888899] text-sm mb-6'>
@@ -64,7 +64,7 @@ const FeaturedProduct = () => {
               <span className='font-bold text-2xl text-[#F0F0F5]'>
                 ₹{products[6].price}
               </span>
-              <span className='text-[#555566] line-through'>
+              <span className='text-[#bebec2] line-through'>
                 ₹{products[6].originalPrice}
               </span>
               <span className='badge-neon text-xs font-bold px-2.5 py-1 rounded-lg'>
@@ -73,10 +73,8 @@ const FeaturedProduct = () => {
             </div>
             <div className='flex gap-4'>
               <button
-                onClick={() =>
-                  navigate('product', { productId: products[6].id })
-                }
-                className='px-8 py-3.5 font-bold text-[#0F0F12] bg-[#ccff00] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all'
+                onClick={() => navigate(`product/${products[6].id}`)}
+                className='px-8 py-3.5 font-bold text-[#0F0F12] bg-[#f0f0f5] rounded-xl hover:bg-[#dadada] glow-neon-sm transition-all'
               >
                 View Details
               </button>

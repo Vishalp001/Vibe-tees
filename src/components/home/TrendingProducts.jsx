@@ -10,7 +10,7 @@ const TrendingProducts = () => {
     <section className='py-20 max-w-7xl mx-auto px-6'>
       <div className='flex items-end justify-between mb-10'>
         <div>
-          <p className='text-xs font-mono text-[#ccff00] uppercase tracking-widest mb-2'>
+          <p className='text-xs font-mono text-[#f0f0f5] uppercase tracking-widest mb-2'>
             Most Wanted
           </p>
           <h2 className='font-display text-4xl text-[#F0F0F5]'>
@@ -19,7 +19,7 @@ const TrendingProducts = () => {
         </div>
         <button
           onClick={() => navigate('catalog')}
-          className='text-sm font-semibold text-[#ccff00] hover:text-[#d4ff33] transition-colors'
+          className='text-sm font-semibold text-[#f0f0f5] hover:text-[#dadada] transition-colors'
         >
           See all {products.length} →
         </button>

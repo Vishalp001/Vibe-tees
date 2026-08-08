@@ -34,10 +34,10 @@ export default function Navbar() {
   }, [])
 
   const navLinks = [
+    { label: 'Trending', tag: 'trending' },
     { label: 'Bollywood', tag: 'bollywood' },
     { label: 'Hollywood', tag: 'hollywood' },
     { label: 'Web Series', tag: 'ott' },
-    { label: 'Trending', tag: 'trending' },
   ]
 
   // const navLinks = [
@@ -191,7 +191,7 @@ export default function Navbar() {
             {/* Cart */}
             <button
               onClick={() => setIsDrawerOpen(true)}
-              className='relative p-2.5 text-[#888899] hover:text-[#ccff00] hover:bg-[#ccff00]/10 rounded-xl transition-all'
+              className='relative p-2.5 text-[#888899] hover:text-[#f0f0f5] hover:bg-[#f0f0f5]/10 rounded-xl transition-all'
               aria-label='Cart'
             >
               <svg
@@ -209,7 +209,7 @@ export default function Navbar() {
                 <path d='M16 10a4 4 0 0 1-8 0' />
               </svg>
               {totalItems > 0 && (
-                <span className='absolute -top-1 -right-1 bg-[#ccff00] text-[#0F0F12] text-xs rounded-full w-4 h-4 flex items-center justify-center font-bold leading-none glow-neon-sm'>
+                <span className='absolute -top-1 -right-1 bg-[#f0f0f5] text-[#0F0F12] text-xs rounded-full w-4 h-4 flex items-center justify-center font-bold leading-none glow-neon-sm'>
                   {totalItems}
                 </span>
               )}
@@ -263,7 +263,7 @@ export default function Navbar() {
                   onClick={() => {
                     openLogin()
                   }}
-                  className='px-4 py-2 text-sm font-semibold text-[#0F0F12] bg-[#fff] rounded-xl hover:bg-[#d4ff33] glow-neon-sm transition-all'
+                  className='px-4 py-2 text-sm font-semibold text-[#0F0F12] bg-white rounded-xl hover:bg-[#dadada] glow-neon-sm transition-all'
                 >
                   Login
                 </button>

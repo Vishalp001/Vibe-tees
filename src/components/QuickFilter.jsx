@@ -22,7 +22,7 @@ const QuickFilter = () => {
     >
       <div className='max-w-7xl mx-auto px-6'>
         <div className='flex items-center gap-4 overflow-x-auto'>
-          <span className='text-xs font-mono text-[#555566] uppercase tracking-widest whitespace-nowrap shrink-0'>
+          <span className='text-xs font-mono text-[#bebec2] uppercase tracking-widest whitespace-nowrap shrink-0'>
             Filter by
           </span>
           {quickTags.map((tag) => (

@@ -7,10 +7,10 @@ const Footer = () => {
       <div className='max-w-7xl mx-auto px-6'>
         <div className='grid grid-cols-2 md:grid-cols-4 gap-8 mb-12'>
           <div>
-            <p className='font-display text-xl text-[#ccff00] mb-4 tracking-wider'>
+            <p className='font-display text-xl text-[#f0f0f5] mb-4 tracking-wider'>
               CULT THREADS
             </p>
-            <p className='text-xs text-[#555566] leading-relaxed'>
+            <p className='text-xs text-[#bebec2] leading-relaxed'>
               Wear the dialogue. Own the culture. Built for those who live by
               iconic words.
             </p>
@@ -48,7 +48,7 @@ const Footer = () => {
               <ul className='space-y-2'>
                 {col.links.map((link) => (
                   <li key={link}>
-                    <button className='text-sm text-[#555566] hover:text-[#F0F0F5] transition-colors'>
+                    <button className='text-sm text-[#bebec2] hover:text-[#F0F0F5] transition-colors'>
                       {link}
                     </button>
                   </li>
