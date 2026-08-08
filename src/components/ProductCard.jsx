@@ -31,7 +31,7 @@ export default function ProductCard({ product, compact = false }) {
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onClick={() =>
-        navigate(`product/${product.id}`, { productId: product.id })
+        navigate(`/product/${product.id}`, { productId: product.id })
       }
     >
       {/* Image area */}

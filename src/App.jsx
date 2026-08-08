@@ -9,10 +9,12 @@ import AppRoutes from './routes/AppRoutes'
 import Footer from './components/common/Footer'
 import ValueSection from './components/common/ValueSection'
 import FeaturedProduct from './components/common/FeaturedProduct'
+import ScrollToTop from './components/ScrollToTop'
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <AuthProvider>
         <CartProvider>
           <FilterProvider>
